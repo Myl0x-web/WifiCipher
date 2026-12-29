@@ -1,5 +1,5 @@
 import {useMemo,useState} from "react";
-import {Activity,AlertTriangle,ArrowRight,Check,ChevronRight,Copy,Eye,EyeOff,Fingerprint,Globe2,Link2,FileText,AlertCircle,KeyRound,LockKeyhole,Network,RefreshCw,Search,Settings2,Shield,ShieldAlert,ShieldCheck,Terminal,Wifi,X} from "lucide-react";
+import {Activity,AlertTriangle,ArrowRight,Check,ChevronRight,Copy,Eye,EyeOff,Fingerprint,Globe2,Link2,FileText,AlertCircle,Clock,KeyRound,LockKeyhole,Network,RefreshCw,Search,Settings2,Shield,ShieldAlert,ShieldCheck,Terminal,Wifi,X} from "lucide-react";
 type T={id:string;name:string;level:string;group:string;detail:string;fix:string;manual:string};
 const threats:T[]=[
 {id:"WC-001",name:"Unknown device joined",level:"High",group:"Device trust",detail:"A device is present that is not in the owner's recognised inventory.",fix:"Ask the owner to identify it. If unauthorised, update the Wi-Fi passphrase and review router access.",manual:"Router admin → Connected devices. Compare device labels with the owner's inventory before changing access."},
