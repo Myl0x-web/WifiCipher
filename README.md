@@ -1,24 +1,33 @@
 # WifiCipher
 
-A privacy-first workspace for monitoring and improving networks you own or are explicitly authorized to manage.
+A privacy-first security workspace for networks you own or are explicitly authorised to manage.
 
-## Status
+## Current preview
 
-Early prototype. The initial app is a dashboard shell and a harmless health-check API. It does not scan networks, capture packets, change firewall settings, or control devices.
+The React + TypeScript dashboard includes:
+- Overview with illustrative security metrics and sample priority alerts
+- Searchable threat catalogue with 12 threat patterns and response playbooks
+- Non-invasive diagnostics and a copyable read-only command library
+- Privacy preferences for local-only display, log redaction, VPN status reminders and cosmetic region/device labels
+- Local password generator using the browser cryptographic random number generator
 
-## Planned modules
+**Important:** the dashboard currently uses sample data. It does not discover devices, capture traffic, change public IP addresses, spoof device identity, execute shell commands, change firewall settings or control remote devices.
 
-- Network overview and owner-enrolled device inventory
-- Security alerts and incident history
-- Non-invasive diagnostics
-- Local password tools
-- Explicit, revocable access grants
-- Owner-approved support workflows with least privilege and audit logs
+## Run frontend
 
-## Structure
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-- `frontend/` — React + TypeScript + Vite
-- `backend/` — FastAPI
-- `docs/SECURITY_MODEL.md` — consent and safety requirements
+## Run backend
 
-See the security model before implementing network-facing features.
+```bash
+cd backend
+python -m venv .venv
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+```
+
+See [docs/SECURITY_MODEL.md](docs/SECURITY_MODEL.md) before implementing network-facing features. Any future sensor must be explicitly enrolled by the network owner, use least-privilege credentials, and maintain a visible audit log.
